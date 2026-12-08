@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>เทคโนโลยีธุรกิจดิจิทัล | BTAD</title>
+<meta name="description" content="สาขาเทคโนโลยีธุรกิจดิจิทัล วิทยาลัยเทคโนโลยีบริหารธุรกิจกรุงเทพ (BTAD)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loader"><img src="logo.png" alt=""><span></span></div>
+<div id="prog"></div><div id="glow"></div>
+<header id="nav"><div class="wrap bar">
+  <a href="#home" class="brand"><img src="logo.png" alt="โลโก้ BTAD"><div><b>BTAD</b><small>เทคโนโลยีธุรกิจดิจิทัล</small></div></a>
+  <button id="burger" aria-label="เมนู" aria-expanded="false"><i></i><i></i><i></i></button>
+  <nav id="menu">
+    <a href="#home">หน้าแรก</a><a href="#about">เกี่ยวกับสาขา</a><a href="#curriculum">หลักสูตร</a><a href="#projects">ผลงาน</a><a href="#activities">กิจกรรม</a><a href="#career">อาชีพ</a><a href="#contact">ติดต่อเรา</a>
+    <a href="#contact" class="btn sm">สมัครเรียน</a>
+  </nav></div></header>
+
+<main>
+<section id="home" class="hero"><canvas id="net"></canvas><div class="wrap grid2">
+  <div>
+    <p class="tag">Digital Business Technology</p>
+    <h1>ก้าวสู่อนาคต<br>แห่งโลก<span id="typed"></span></h1>
+    <p class="lead">เรียนรู้การสร้างธุรกิจด้วยเทคโนโลยี ตั้งแต่เขียนเว็บไซต์ ออกแบบ UX/UI การตลาดดิจิทัล ไปจนถึง AI ลงมือทำโปรเจกต์จริงตั้งแต่ปีแรก</p>
+    <div class="cta"><a href="#about" class="btn">รู้จักสาขาของเรา</a><a href="#contact" class="btn ghost">สมัครเรียน</a></div>
+  </div>
+  <div class="heroart" id="heroart"></div>
+</div></section>
+
+<div class="marq" aria-hidden="true"><div id="mq"></div></div>
+<section class="statsec"><div class="wrap stats">
+  <div><b data-n="8">0</b><span>กลุ่มวิชาหลัก</span></div>
+  <div><b data-n="7">0</b><span>เส้นทางอาชีพ</span></div>
+  <div><b data-n="5">0</b><span>ประเภทผลงาน</span></div>
+  <div><b data-n="100" data-s="%">0</b><span>เรียนแบบลงมือทำ</span></div>
+</div></section>
+
+<section id="about" class="alt"><div class="wrap">
+  <h2>เกี่ยวกับสาขา</h2>
+  <div class="grid2 top">
+    <div class="txt">
+      <p>สาขาเทคโนโลยีธุรกิจดิจิทัล ผสานความรู้ด้านธุรกิจเข้ากับทักษะเทคโนโลยี เพื่อสร้างบุคลากรที่ทำงานกับเครื่องมือดิจิทัลได้จริงและเข้าใจโจทย์ของธุรกิจ</p>
+      <p><b>วิสัยทัศน์:</b> เป็นสาขาที่ผลิตนักเทคโนโลยีธุรกิจที่พร้อมทำงานและต่อยอดในยุคดิจิทัล</p>
+      <p><b>เป้าหมาย:</b> ให้ผู้เรียนมีผลงานจริง มีทักษะที่ตลาดต้องการ และเรียนรู้ได้ต่อเนื่อง</p>
+      <p class="note">* ประวัติและความเป็นมาของสาขา: รอข้อมูลจากสถานศึกษา</p>
+    </div>
+    <div class="feats">
+      <div class="card"><h3>เรียนแบบลงมือทำ</h3><p>ทุกรายวิชามีชิ้นงานและโปรเจกต์</p></div>
+      <div class="card"><h3>ธุรกิจ + เทคโนโลยี</h3><p>เข้าใจทั้งโค้ดและตลาด</p></div>
+      <div class="card"><h3>เครื่องมือทันสมัย</h3><p>ฝึกกับเครื่องมือและ AI ที่ใช้จริง</p></div>
+      <div class="card"><h3>สร้างพอร์ตโฟลิโอ</h3><p>มีผลงานพร้อมสมัครงานหรือเรียนต่อ</p></div>
+    </div>
+  </div>
+  <div class="strip" id="aboutArt"></div>
+</div></section>
+
+<section id="curriculum"><div class="wrap">
+  <h2>หลักสูตรการเรียน</h2><p class="sub">เนื้อหาที่ผู้เรียนจะได้เรียนรู้ (รายวิชาจริงอาจแตกต่างตามหลักสูตรที่สถานศึกษากำหนด)</p>
+  <div class="cards" id="courses"></div>
+</div></section>
+
+<section id="projects" class="alt"><div class="wrap">
+  <h2>ผลงานนักศึกษา</h2><p class="sub">ภาพตัวอย่างประกอบ — เปลี่ยนเป็นผลงานจริงได้ในไฟล์ script.js</p>
+  <div class="filters" id="filters"></div>
+  <div class="gallery" id="gallery"></div>
+</div></section>
+
+<section id="activities"><div class="wrap">
+  <h2>กิจกรรมสาขา</h2>
+  <div class="cards three" id="acts"></div>
+</div></section>
+
+<section id="career" class="alt"><div class="wrap">
+  <h2>อาชีพในอนาคต</h2><p class="sub">แตะการ์ดเพื่อดูว่าอาชีพนี้ทำอะไร</p>
+  <div class="chips" id="jobs"></div>
+  <div class="card jobinfo" id="jobinfo"></div>
+</div></section>
+
+<section id="contact"><div class="wrap grid2 top">
+  <div>
+    <h2>ติดต่อเรา</h2>
+    <ul class="info">
+      <li><b>สถานศึกษา</b> วิทยาลัยเทคโนโลยีบริหารธุรกิจกรุงเทพ (BTAD) เขตวัฒนา กรุงเทพมหานคร</li>
+      <li><b>โทรศัพท์</b> [รอข้อมูลจากสถานศึกษา]</li>
+      <li><b>Facebook</b> <a id="fb" href="https://www.facebook.com/search/top?q=BTAD%20Bangkok%20Technological%20College" target="_blank" rel="noopener">ค้นหาเพจบน Facebook</a></li>
+    </ul>
+    <form id="form">
+      <input required name="n" placeholder="ชื่อ-นามสกุล" aria-label="ชื่อ">
+      <input required name="c" placeholder="เบอร์โทรหรือ LINE ID" aria-label="ช่องทางติดต่อ">
+      <textarea name="m" rows="3" placeholder="สิ่งที่อยากสอบถาม" aria-label="ข้อความ"></textarea>
+      <button class="btn" type="submit">สอบถามข้อมูลเพิ่มเติม</button>
+      <p id="ok" hidden></p>
+    </form>
+  </div>
+  <iframe title="แผนที่" loading="lazy" src="https://www.google.com/maps?q=%E0%B8%A7%E0%B8%B4%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%A5%E0%B8%B1%E0%B8%A2%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B8%98%E0%B8%B8%E0%B8%A3%E0%B8%81%E0%B8%B4%E0%B8%88%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%20%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%A7%E0%B8%B1%E0%B8%92%E0%B8%99%E0%B8%B2&output=embed"></iframe>
+</div></section>
+</main>
+
+<footer><div class="wrap"><img src="logo.png" alt=""><p>© <span id="yr"></span> สาขาเทคโนโลยีธุรกิจดิจิทัล วิทยาลัยเทคโนโลยีบริหารธุรกิจกรุงเทพ (BTAD)</p></div></footer>
+<button id="top" aria-label="กลับขึ้นด้านบน">↑</button>
+<div id="lb" hidden><button aria-label="ปิด">✕</button><div id="lbimg"></div><p id="lbcap"></p></div>
+<script src="script.js"></script>
+</body></html>
